@@ -1,0 +1,7 @@
+{
+  "leftEdgeBehavior": "sidebar",
+  "rightEdgeBehavior": "parallel",
+  "edgeTriggerWidth": 12,
+  "triggerDelay": 0,
+  "closeDelay": 200
+}

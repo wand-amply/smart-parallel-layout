@@ -1,0 +1,9 @@
+{
+  "id": "smart-parallel-layout",
+  "name": "Smart Parallel Layout & Auto Sidebar",
+  "version": "1.2.0",
+  "minAppVersion": "1.13.0",
+  "description": "Auto sidebars and temporary direction-aware parallel reading/editing views.",
+  "author": "AI Assistant",
+  "isDesktopOnly": true
+}
