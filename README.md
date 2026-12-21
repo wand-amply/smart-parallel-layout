@@ -11,7 +11,7 @@ Desktop only. Requires Obsidian 1.13.0 or later.
   - **Sidebar** — expand that side's sidebar.
   - **Parallel split** — open a temporary split of the same note on that side.
   - **None** — do nothing.
-- A sidebar opened this way collapses again automatically when the pointer moves away from it.
+- A sidebar on an edge set to Sidebar collapses automatically when the pointer moves away from it, however it was opened.
 - The temporary parallel split shows the same note in the opposite mode: Reading view opens a Source view beside it, and Source / Live Preview opens a Reading view beside it.
 - The parallel split opens at the same scroll position as the original note, is linked to it, and takes focus.
 - The temporary split closes automatically after the pointer returns to the original pane.
